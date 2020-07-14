@@ -2,8 +2,8 @@ Welkom op de WIKI van HNNW
 
 ## Installatie instructies
 
-- [Bouw een lokaal ontwikkelsysteem](wiki/local)
-- [Bouw een (productie) server](wiki/server)
+- [Bouw een lokaal ontwikkelsysteem](wiki/local).
+- [Bouw een (productie) server](wiki/server).
 
 ## Hulp nodig?
 
