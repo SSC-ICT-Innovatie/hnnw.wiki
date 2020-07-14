@@ -1,5 +1,3 @@
-# HNNW Wiki
-
 Welkom op de WIKI van HNNW
 
 ## Installatie instructies
